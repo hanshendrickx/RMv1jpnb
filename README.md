@@ -17,6 +17,12 @@ This repository contains a Jupyter Notebook for calculating and analyzing data r
 
 ## Installation
 
+### Prerequisites
+- Python 3.8 or higher
+- pip package manager
+
+### Steps
+
 1. Clone the repository:
 ```bash
 git clone https://github.com/hanshendrickx/RMv1jpnb.git
